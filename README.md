@@ -20,7 +20,7 @@
 
 ## Add it to your site
 
-Start by getting a TensorPass site key for your website (see [The site key](#the-site-key)). One command creates it, after you sign in to TensorPass in the browser it opens. The command needs [Node.js](https://nodejs.org), which brings `npx`. Without Node.js, create the same key on the page Your sites at https://plan.tensorpass.app/sites.
+Start by getting a TensorPass site key for your website (see [The site key](#the-site-key)). One command creates it, after you sign in to TensorPass in the browser it opens. The command needs [Node.js](https://nodejs.org), which brings `npx`. The published package declares no minimum Node.js version, so the Node.js 26 or later rule in Contributing applies only to working on this repository, not to running this command. Without Node.js, create the same key on the page Your sites at https://plan.tensorpass.app/sites.
 
 ```bash
 npx @tensorpass/aiconnect site-key shop.example
